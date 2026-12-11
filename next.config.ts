@@ -33,7 +33,21 @@ const securityHeaders = [
   },
 ]
 
+// Rayan's personal site lives in its own Vercel project and is served here at /muhammadrayanrauf.
+// Set PERSONAL_SITE_URL (for example https://rayan-personal-site.vercel.app) in this project's environment.
+const PERSONAL_SITE_PATH = "/muhammadrayanrauf"
+const personalSiteUrl = process.env.PERSONAL_SITE_URL?.replace(/\/$/, "")
+
 const nextConfig: NextConfig = {
+  async rewrites() {
+    if (!personalSiteUrl) return []
+    return {
+      beforeFiles: [
+        { source: PERSONAL_SITE_PATH, destination: `${personalSiteUrl}${PERSONAL_SITE_PATH}` },
+        { source: `${PERSONAL_SITE_PATH}/:path*`, destination: `${personalSiteUrl}${PERSONAL_SITE_PATH}/:path*` },
+      ],
+    }
+  },
   async redirects() {
     return [
       {
@@ -55,7 +69,8 @@ const nextConfig: NextConfig = {
   async headers() {
     return [
       {
-        source: "/(.*)",
+        // Every path except the personal site, which sets its own headers (it embeds Calendly).
+        source: "/((?!muhammadrayanrauf).*)",
         headers: securityHeaders,
       },
     ]
