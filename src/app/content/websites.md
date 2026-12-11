@@ -8,7 +8,7 @@ Anything in [brackets] is a placeholder Ahmed fills in. Everything else is final
 
 Title tag: Conversion-Focused Websites for Service Businesses | Aronix
 Meta description: We build websites that turn visitors into enquiries. Fast, clear, and built around how your customers actually decide to make contact.
-Canonical: https://aronix.io/services/websites
+Canonical: https://www.automatewitharonix.com/services/websites
 
 ---
 

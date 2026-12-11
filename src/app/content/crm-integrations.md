@@ -8,7 +8,7 @@ Anything in [brackets] is a placeholder Ahmed fills in. Everything else is final
 
 Title tag: CRM & System Integrations | Aronix
 Meta description: We connect the tools your business runs on so data moves between them automatically. No more copy-pasting between systems or deals falling through the cracks.
-Canonical: https://aronix.io/services/crm-integrations
+Canonical: https://www.automatewitharonix.com/services/crm-integrations
 
 ---
 

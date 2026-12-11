@@ -109,7 +109,7 @@ async function generatePostOg(params: Promise<{ slug: string }>) {
               color: "#EA4B71",
             }}
           >
-            aronix.io/blog
+            automatewitharonix.com/blog
           </div>
         </div>
       </div>

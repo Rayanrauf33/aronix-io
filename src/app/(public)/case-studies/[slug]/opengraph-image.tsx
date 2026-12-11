@@ -104,7 +104,7 @@ async function generateCaseStudyOg(params: Promise<{ slug: string }>) {
               color: "#EA4B71",
             }}
           >
-            aronix.io
+            automatewitharonix.com
           </div>
         </div>
       </div>

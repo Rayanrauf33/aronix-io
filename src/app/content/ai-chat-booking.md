@@ -8,7 +8,7 @@ Anything in [brackets] is a placeholder Ahmed fills in. Everything else is final
 
 Title tag: AI Chat & Booking for Service Businesses | Aronix
 Meta description: An AI chat agent on your website that answers questions, qualifies visitors, and books appointments directly into your calendar. Works while you sleep.
-Canonical: https://aronix.io/services/ai-chat-booking
+Canonical: https://www.automatewitharonix.com/services/ai-chat-booking
 
 ---
 

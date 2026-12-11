@@ -87,7 +87,7 @@ export async function POST(request: Request) {
   </table>
 
   <p style="margin:32px 0 0;font-size:12px;color:#999">
-    Sent from aronix.io/contact
+    Sent from automatewitharonix.com/contact
   </p>
 </body>
 </html>`

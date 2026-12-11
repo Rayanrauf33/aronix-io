@@ -27,6 +27,9 @@ export default function robots(): MetadataRoute.Robots {
         disallow: DISALLOW,
       },
     ],
-    sitemap: ["https://aronix.io/sitemap.xml", "https://www.automatewitharonix.com/muhammadrayanrauf/sitemap.xml"],
+    sitemap: [
+      "https://www.automatewitharonix.com/sitemap.xml",
+      "https://www.automatewitharonix.com/muhammadrayanrauf/sitemap.xml",
+    ],
   }
 }

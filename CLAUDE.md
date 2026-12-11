@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project overview
 
-Aronix (aronix.io) is a blog-focused marketing website with a protected dashboard for blog management. Invite-only auth, no public registration.
+Aronix (automatewitharonix.com) is a blog-focused marketing website with a protected dashboard for blog management. Invite-only auth, no public registration.
 
 - **Stack**: Next.js 15 (App Router), TypeScript (strict), Tailwind CSS v4, Supabase (database, auth, storage), Vercel
 - **Repo**: github.com/rayanrauf33/aronix-io

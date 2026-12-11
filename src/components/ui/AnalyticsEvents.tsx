@@ -31,7 +31,7 @@ export function AnalyticsEvents() {
         }
 
         // External link clicks
-        if (href.startsWith("http") && !href.includes("aronix.io")) {
+        if (href.startsWith("http") && !href.includes("automatewitharonix.com")) {
           analytics.externalLinkClick(href, getCtaLabel(link) ?? href)
           return
         }

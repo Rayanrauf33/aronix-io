@@ -8,7 +8,7 @@ Anything in [brackets] is a placeholder Ahmed fills in. Everything else is final
 
 Title tag: Speed-to-Lead Automation for Service Businesses | Aronix
 Meta description: Respond to every new lead in under 5 minutes, automatically, over SMS, email, or WhatsApp. No more leads going cold while you're with another customer.
-Canonical: https://aronix.io/services/instant-lead-response
+Canonical: https://www.automatewitharonix.com/services/instant-lead-response
 
 ---
 
