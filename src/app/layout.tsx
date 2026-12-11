@@ -30,7 +30,7 @@ const plexMono = IBM_Plex_Mono({
 })
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://aronix.io"),
+  metadataBase: new URL("https://www.automatewitharonix.com"),
   title: {
     template: "%s | Aronix",
     default: "Aronix | Business Automation for Growing Companies",

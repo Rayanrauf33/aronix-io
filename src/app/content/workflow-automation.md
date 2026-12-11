@@ -8,7 +8,7 @@ Anything in [brackets] is a placeholder Ahmed fills in. Everything else is final
 
 Title tag: Workflow & Process Automation for Growing Businesses | Aronix
 Meta description: We map the manual processes slowing your team down and build automated systems that run them without human input. Less admin, fewer errors, more time on actual work.
-Canonical: https://aronix.io/services/workflow-automation
+Canonical: https://www.automatewitharonix.com/services/workflow-automation
 
 ---
 

@@ -1,6 +1,6 @@
 import type { BlogPost } from "@/types"
 
-const SITE_URL = "https://aronix.io"
+const SITE_URL = "https://www.automatewitharonix.com"
 const SITE_NAME = "Aronix"
 const LOGO_URL = `${SITE_URL}/icon-512x512.png`
 

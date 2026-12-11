@@ -4,7 +4,7 @@ import { getPublishedCaseStudies } from "@/lib/supabase/case-studies"
 
 export const revalidate = 3600
 
-const SITE_URL = "https://aronix.io"
+const SITE_URL = "https://www.automatewitharonix.com"
 
 // lastModified must be bumped by hand whenever a route's actual content changes.
 // Do not replace with new Date() here, search engines discount a sitemap where

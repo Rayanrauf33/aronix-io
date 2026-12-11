@@ -2,7 +2,7 @@
 
 ## Project
 Blog-focused website with a protected dashboard for blog management.
-- Domain: aronix.io
+- Domain: automatewitharonix.com
 - GitHub: https://github.com/rayanrauf33/aronix-io
 
 ## Stack

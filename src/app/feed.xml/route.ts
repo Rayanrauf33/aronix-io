@@ -1,6 +1,6 @@
 import { getPublishedPosts } from "@/lib/supabase/blog"
 
-const SITE_URL = "https://aronix.io"
+const SITE_URL = "https://www.automatewitharonix.com"
 
 function escapeXml(str: string): string {
   return str

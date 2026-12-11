@@ -9,7 +9,7 @@ Anything in [brackets] is a placeholder Ahmed fills in. Everything else is final
 
 Title tag: AI Automation Services for Service Businesses | Aronix
 Meta description: Aronix builds the systems that capture leads, automate your operations, and get your business found locally. See what we build and how it works.
-Canonical: https://aronix.io/services
+Canonical: https://www.automatewitharonix.com/services
 
 ---
 

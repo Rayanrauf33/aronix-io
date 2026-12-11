@@ -96,7 +96,7 @@ export async function renderDefaultOg(): Promise<ImageResponse> {
             fontWeight: 800,
           }}
         >
-          aronix.io
+          automatewitharonix.com
         </div>
       </div>
     ),

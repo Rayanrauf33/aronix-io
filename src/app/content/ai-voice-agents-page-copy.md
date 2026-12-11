@@ -8,7 +8,7 @@ Anything in [brackets] is a placeholder Ahmed fills in. Everything else is final
 
 Title tag: AI Voice Agents for Service Businesses | Aronix
 Meta description: An AI receptionist that answers in two rings, books appointments into your calendar, and texts you a summary of every call. Nights and weekends included.
-Canonical: https://aronix.io/services/ai-voice-agents
+Canonical: https://www.automatewitharonix.com/services/ai-voice-agents
 
 ---
 

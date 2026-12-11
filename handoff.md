@@ -7,7 +7,7 @@ Reading this file is all a new Claude instance needs to get up to speed.
 
 ## What this project is
 
-Aronix (aronix.io) is a marketing website for an automation and web agency.
+Aronix (automatewitharonix.com) is a marketing website for an automation and web agency.
 Stack: Next.js 15 (App Router), TypeScript strict, Tailwind CSS v4, Supabase (auth/db/storage), Vercel.
 Repo: github.com/Rayanrauf33/aronix-io
 
@@ -32,7 +32,7 @@ Set in `.env.local` (local) and Vercel dashboard (production). All required.
 | `NEXT_PUBLIC_SUPABASE_URL` | Supabase project URL |
 | `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Supabase public anon key |
 | `SUPABASE_SERVICE_ROLE_KEY` | Supabase admin key (server only) |
-| `NEXT_PUBLIC_SITE_URL` | Canonical base URL (e.g. https://aronix.io) — required for OG images |
+| `NEXT_PUBLIC_SITE_URL` | Canonical base URL (e.g. https://www.automatewitharonix.com) — required for OG images |
 | `AI_API_KEY` | OpenRouter API key for AutomationScout chat widget |
 | `AI_BASE_URL` | OpenRouter base URL |
 | `AI_MODEL` | Model string for AutomationScout |
@@ -126,9 +126,9 @@ AI Voice Agents, AI Chat & Booking, Instant Lead Response, Websites,
 Workflow Automation, CRM Integrations, Local SEO, Not sure yet.
 
 **Sender address:** Currently `onboarding@resend.dev` (works without domain
-verification but Resend may throttle in production). Once aronix.io is verified
+verification but Resend may throttle in production). Once automatewitharonix.com is verified
 in the Resend dashboard, change the `from` line in `src/app/api/contact/route.ts`
-to `Aronix Contact <hello@aronix.io>` or similar.
+to `Aronix Contact <hello@automatewitharonix.com>` or similar.
 
 ---
 
@@ -154,7 +154,7 @@ Framer Motion useInView entrance with 0.08s stagger.
    `.env.local` and Vercel env vars.
 
 2. **Verify Resend domain** — currently sending from `onboarding@resend.dev`.
-   Verify `aronix.io` in the Resend dashboard, then update the `from` line in
+   Verify `automatewitharonix.com` in the Resend dashboard, then update the `from` line in
    `src/app/api/contact/route.ts`.
 
 3. **Legal pages** — no privacy policy or terms of service exist. Under UK GDPR,

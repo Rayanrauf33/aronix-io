@@ -8,7 +8,7 @@ Anything in [brackets] is a placeholder Ahmed fills in. Everything else is final
 
 Title tag: Local SEO for Service Businesses | Aronix
 Meta description: Get found by customers searching for your services in your area. We handle Google Business Profile, local citations, and on-page SEO so you rank where it matters.
-Canonical: https://aronix.io/services/local-seo
+Canonical: https://www.automatewitharonix.com/services/local-seo
 
 ---
 
