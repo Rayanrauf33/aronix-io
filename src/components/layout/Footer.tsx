@@ -34,6 +34,8 @@ const columns = [
       { label: "Case Studies", href: "/case-studies" },
       { label: "Blog",         href: "/blog" },
       { label: "Contact",      href: "/contact" },
+      // A separate app served under this domain, so it gets a plain link (see below).
+      { label: "Rayan's portfolio", href: "/muhammadrayanrauf", plain: true },
     ],
   },
   {
@@ -107,16 +109,18 @@ export function Footer() {
                 {heading}
               </h4>
               <ul className="flex flex-col gap-2.5 list-none p-0 m-0" role="list">
-                {links.map(({ label, href }) => (
-                  <li key={label}>
-                    <Link
-                      href={href}
-                      className="text-[14px] text-[var(--ax-fg-on-dark-2)] hover:text-white transition-colors duration-150 ease-out"
-                    >
-                      {label}
-                    </Link>
-                  </li>
-                ))}
+                {links.map((link) => {
+                  const className = "text-[14px] text-[var(--ax-fg-on-dark-2)] hover:text-white transition-colors duration-150 ease-out"
+                  return (
+                    <li key={link.label}>
+                      {"plain" in link ? (
+                        <a href={link.href} className={className}>{link.label}</a>
+                      ) : (
+                        <Link href={link.href} className={className}>{link.label}</Link>
+                      )}
+                    </li>
+                  )
+                })}
               </ul>
             </nav>
           ))}
