@@ -59,6 +59,7 @@ const founders = [
     bio: "Rayan focuses on business process automation and operations. He works directly with clients to map their existing workflows, identify where manual work is costing the most, and oversee the build of the systems that replace it.",
     linkedin: "https://www.linkedin.com/in/muhammad-rayan-business-process-automation/",
     linkedinLabel: "Muhammad Rayan on LinkedIn",
+    website: { href: "/muhammadrayanrauf", label: "Rayan's portfolio" },
   },
 ]
 
@@ -98,7 +99,10 @@ export default function AboutPage() {
           __html: toJsonLd(personSchema({
             name: "Muhammad Rayan",
             jobTitle: "Co-Founder",
-            sameAs: "https://www.linkedin.com/in/muhammad-rayan-business-process-automation/",
+            sameAs: [
+              "https://www.linkedin.com/in/muhammad-rayan-business-process-automation/",
+              "https://www.automatewitharonix.com/muhammadrayanrauf",
+            ],
           })),
         }}
       />
@@ -205,13 +209,14 @@ export default function AboutPage() {
                     {founder.bio}
                   </p>
 
+                  <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
                   {/* LinkedIn */}
                   <a
                     href={founder.linkedin}
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={founder.linkedinLabel}
-                    className="mt-8 inline-flex items-center gap-2 transition-colors duration-150 hover:text-[var(--ax-fg-1)]"
+                    className="inline-flex items-center gap-2 transition-colors duration-150 hover:text-[var(--ax-fg-1)]"
                     style={{
                       color: "var(--ax-fg-3)",
                       fontFamily: "var(--ax-font-body)",
@@ -231,6 +236,24 @@ export default function AboutPage() {
                     </svg>
                     LinkedIn
                   </a>
+
+                  {/* Personal site: a plain link, since it is a separate app served under this domain */}
+                  {founder.website && (
+                    <a
+                      href={founder.website.href}
+                      className="inline-flex items-center gap-1.5 transition-colors duration-150 hover:text-[var(--ax-fg-1)]"
+                      style={{
+                        color: "var(--ax-fg-3)",
+                        fontFamily: "var(--ax-font-body)",
+                        fontSize: "14px",
+                        fontWeight: 500,
+                      }}
+                    >
+                      {founder.website.label}
+                      <span aria-hidden="true">&rarr;</span>
+                    </a>
+                  )}
+                  </div>
                 </article>
               </Reveal>
             ))}

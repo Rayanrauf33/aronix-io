@@ -43,7 +43,10 @@ export function organizationSchema() {
       {
         "@type": "Person",
         name: "Muhammad Rayan",
-        sameAs: "https://www.linkedin.com/in/muhammad-rayan-business-process-automation/",
+        sameAs: [
+          "https://www.linkedin.com/in/muhammad-rayan-business-process-automation/",
+          "https://www.automatewitharonix.com/muhammadrayanrauf",
+        ],
       },
     ],
   }
@@ -60,7 +63,7 @@ export function personSchema({
 }: {
   name: string
   jobTitle: string
-  sameAs: string
+  sameAs: string | string[]
 }) {
   return {
     "@context": "https://schema.org",
@@ -72,7 +75,7 @@ export function personSchema({
       name: SITE_NAME,
       url: SITE_URL,
     },
-    sameAs: [sameAs],
+    sameAs: Array.isArray(sameAs) ? sameAs : [sameAs],
   }
 }
 
